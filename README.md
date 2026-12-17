@@ -52,7 +52,6 @@ Once installed, the plugin adds a sidebar panel in RuneLite showing:
 
 For issues, feature requests, or questions:
 - Check the [GitHub Issues](https://github.com/tunatroll/grand-flip-out/issues)
-- Visit the [RuneLite Discord](https://runelite.net/discord)
 
 ## License
 
